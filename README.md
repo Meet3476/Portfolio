@@ -1,12 +1,12 @@
 # 🪪 Interactive 3D Lanyard Portfolio
 
-Interactive 3D lanyard badge portfolio for Meet Darji — UI/UX Designer & CS Undergraduate. Built with HTML, Tailwind CSS, and vanilla JavaScript featuring spring-physics drag & flip interactions, scroll-reveal animations, and a slide-out navigation menu.
+Interactive 3D lanyard badge portfolio — UI/UX Designer & CS Undergraduate. Built with HTML, Tailwind CSS, and vanilla JavaScript featuring spring-physics drag & flip interactions, scroll-reveal animations, and a slide-out navigation menu.
 
 ---
 
 # 🚀 Overview
 
-Welcome to my personal **UI/UX Design & Web Portfolio**.
+Welcome to my personal **UI/UX Designer Portfolio**.
 
 Built as a single, zero-build, self-contained HTML file (`index.html`), this portfolio pairs a bold obsidian-black, signal-red (`#FF1200`), and white editorial theme with an interactive 3D hanging lanyard ID badge.
 
