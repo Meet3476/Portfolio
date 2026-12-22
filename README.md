@@ -1,12 +1,6 @@
-# 🪪 Meet Darji — Interactive 3D Lanyard Portfolio
+# 🪪 Interactive 3D Lanyard Portfolio
 
-A Bold, Dark-Themed Interactive Personal Portfolio Featuring a Physics-Based 3D Hanging Lanyard ID Badge.
-
-[https://img.shields.io/badge/PROJECT-PORTFOLIO%20WEBSITE-FF1200]
-[https://img.shields.io/badge/DESIGN-UI%2FUX%20%26%20EDITORIAL-black]
-[https://img.shields.io/badge/FRONTEND-HTML%20%7C%20CSS%20%7C%20JS-blue]
-[https://img.shields.io/badge/STYLING-TAILWIND%20CSS-38B2AC]
-[https://img.shields.io/badge/HOSTING-GITHUB%20PAGES-green]
+Interactive 3D lanyard badge portfolio for Meet Darji — UI/UX Designer & CS Undergraduate. Built with HTML, Tailwind CSS, and vanilla JavaScript featuring spring-physics drag & flip interactions, scroll-reveal animations, and a slide-out navigation menu.
 
 ---
 
