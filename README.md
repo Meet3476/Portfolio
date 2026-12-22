@@ -2,6 +2,8 @@
 
 Interactive 3D lanyard badge portfolio — UI/UX Designer & CS Undergraduate. Built with HTML, Tailwind CSS, and vanilla JavaScript featuring spring-physics drag & flip interactions, scroll-reveal animations, and a slide-out navigation menu.
 
+Click Here : https://meet3476.github.io/Portfolio/
+
 ---
 
 # 🚀 Overview
